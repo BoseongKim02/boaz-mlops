@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/boaz-mlops-banner.svg" width="100%" alt="boaz-mlops · Fraud detection MLOps pipeline">
+<img src="./boaz-mlops-banner.svg" width="100%" alt="boaz-mlops · Fraud detection MLOps pipeline">
 
 <br>
 
